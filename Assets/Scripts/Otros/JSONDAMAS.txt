@@ -1,0 +1,70 @@
+{
+    "columna": [
+        {
+            "key" : "f",
+            "value" : 0
+        },
+        {
+            "key" : "g",
+            "value" : 1
+        },
+        {
+            "key" : "h",
+            "value" : 2
+        },
+        {
+            "key" : "i",
+            "value" : 3
+        },
+                {
+            "key" : "j",
+            "value" : 4
+        },
+        {
+            "key" : "k",
+            "value" : 5
+        },
+        {
+            "key" : "l",
+            "value" : 6
+        },
+        {
+            "key" : "m",
+            "value" : 7
+        }
+    ],
+    "fila": [
+        {
+            "key" : "uno",
+            "value" : 7
+        },
+        {
+            "key" : "dos",
+            "value" : 6
+        },
+        {
+            "key" : "tres",
+            "value" : 5
+        },
+        {
+            "key" : "cuatro",
+            "value" : 4
+        },
+                {
+            "key" : "cinco",
+            "value" : 3
+        },
+        {
+            "key" : "seis",
+            "value" : 2
+        },
+        {
+            "key" : "siete",
+            "value" : 1
+        },
+        {
+            "key" : "ocho",
+            "value" : 0
+        }
+    ]
+}
